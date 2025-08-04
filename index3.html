@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<style>
+.list-group .demo a{
+  width: 400px;
+  height: auto;
+}
+.img1{ height: 300px;
+width: 200px;}
+
+
+
+
+</style>
+
+
+
+
+  </head>
+
+
+  <body>
+    <h1>Hello, world!</h1>
+    <button type="button" class="btn btn-primary">Primary</button>
+<button type="button" class="btn btn-secondary">Secondary</button>
+<button type="button" class="btn btn-success">Success</button>
+<button type="button" class="btn btn-danger">Danger</button>
+<button type="button" class="btn btn-warning">Warning</button>
+<button type="button" class="btn btn-info">Info</button>
+<button type="button" class="btn btn-light">Light</button>
+<button type="button" class="btn btn-dark">Dark</button>
+
+<button type="button" class="btn btn-link">Link</button> <br>
+
+<br>
+<div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+  <label class="btn btn-outline-primary" for="btnradio1">like &#128077;</label>
+
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+  <label class="btn btn-outline-primary" for="btnradio2">comment &#128172;</label>
+
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+  <label class="btn btn-outline-primary" for="btnradio3">share  &#128260;</label>
+</div
+<div class="list-group  ">
+  <a href="#" class="list-group-item list-group-item-action list-group-item-danger">A simple default list group item</a>
+  
+  <a href="#" class="list-group-item list-group-item-action list-group-item-primary ">A simple primary list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-secondary">A simple secondary list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-success">A simple success list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-danger">A simple danger list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-warning">A simple warning list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-info">A simple info list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-light">A simple light list group item</a>
+  <a href="#" class="list-group-item list-group-item-action list-group-item-dark">A simple dark list group item</a>
+</div>
+<div class="card">
+  <img src="/bmw.jpg" class="card-img-top img1" alt="...">
+
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="https://getbootstrap.com/docs/5.3/components/button-group/" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+
+<div class="card" aria-hidden="true">
+  <img src="/p-4.jpg" class="card-img-top img1" alt="...">
+  <div class="card-body">
+    <h5 class="card-title placeholder-glow">
+      <span class="placeholder col-6"></span>
+    </h5>
+    <p class="card-text placeholder-glow">
+      <span class="placeholder col-7"></span>
+      <span class="placeholder col-4"></span>
+      <span class="placeholder col-4"></span>
+      <span class="placeholder col-6"></span>
+      <span class="placeholder col-8"></span>
+    </p>
+    <a class="btn btn-primary disabled placeholder col-6" aria-disabled="true"></a>
+  </div>
+</div>
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus, nesciunt magni. Ducimus quasi quas reiciendis perspiciatis quia quod impedit! Suscipit minus rem ipsam voluptate ratione architecto velit expedita unde totam veritatis adipisci molestiae ullam eos, ea explicabo quam dolorem dolor dolorum facere! Corrupti et repudiandae modi repellat quae sapiente perspiciatis corporis aliquam, voluptate quia distinctio, maiores ex illo odio, sint totam. Ratione deserunt assumenda quia id quod distinctio nostrum voluptatum tempora, obcaecati reiciendis, numquam quo?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+<button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+  Toggle static offcanvas
+</button>
+
+<div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="staticBackdropLabel">Offcanvas</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+ 
+  <div class="offcanvas-body">
+    <div>
+      I will not close if you click outside of me. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla placeat cum beatae inventore architecto ratione enim! Voluptate aut quae delectus omnis non perspiciatis corporis laudantium a. Excepturi totam quis, neque aliquid harum consequatur doloribus eos quaerat placeat sit corrupti consequuntur animi? Non quae dignissimos veniam cumque illo, fuga ipsum perferendis nisi corporis nesciunt ullam natus at veritatis, accusantium officiis, quod facere molestiae deleniti. Ad provident sit quisquam voluptas atque quam vitae corporis, optio culpa recusandae perferendis odio, harum repudiandae, reiciendis voluptatum aut iusto! Ducimus repudiandae, a asperiores deserunt iure enim nihil fugit debitis cum, facere nisi eius aliquam esse numquam.
+    </div>
+  </div>
+</div> 
+<br>
+<br>
+   <div class="progress" role="progressbar" aria-label="Success example" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"> 
+  <div class="progress-bar text-bg-success" style="width: 25%">25%</div>
+</div>
+<div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 50%">50%</div> 
+</div>
+<div class="progress" role="progressbar" aria-label="Warning example" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"> 
+  <div class="progress-bar text-bg-warning" style="width: 95%">95%</div>
+</div> 
+<div class="progress" role="progressbar" aria-label="Danger example" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"> <
+  <div class="progress-bar text-bg-danger" style="width: 100%">100%</div>
+</div>
+
+<div class="spinner-border m-5" role="status">
+  <span class="visually-hidden">Loading...</span>
+</div>
+
+<div class="container bg-warning bg-danger bg-opacity-100 border border-4 border-primary rounded-3">
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus quas exercitationem ducimus tempora expedita vero nostrum optio, assumenda eum asperiores aperiam at quos a eos? Quia tempore earum cum facere!</p>
+
+</div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>
